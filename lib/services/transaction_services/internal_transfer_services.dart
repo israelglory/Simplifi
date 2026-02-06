@@ -57,7 +57,7 @@ class InternalTransferService {
   }) async {
     await _getDate();
     DateTime dateNow = DateTime.now();
-    final date = Jiffy(dateNow).format('dd-MM-yyyy');
+    final date = Jiffy.parse(dateNow.toString()).format(pattern: 'dd-MM-yyyy');
     final bankLogo = getBankImage('Simplifi');
     final docRef = _firestore
         .collection('users')
@@ -94,7 +94,7 @@ class InternalTransferService {
   }) async {
     await _getDate();
     DateTime dateNow = DateTime.now();
-    final date = Jiffy(dateNow).format('dd-MM-yyyy');
+    final date = Jiffy.parse(dateNow.toString()).format(pattern: 'dd-MM-yyyy');
     final bankLogo = getBankImage('Simplifi');
     final docRef = _firestore
         .collection('users')

@@ -9,7 +9,7 @@ class TransferReceipt extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     DateTime dateNow = DateTime.now();
-    final date = Jiffy(dateNow).format('dd-MM-yyyy');
+    final date = Jiffy.parse(dateNow.toString()).format(pattern: 'dd-MM-yyyy');
     return Container(
       padding: const EdgeInsets.only(left: 16.0, right: 16.0),
       child: Column(

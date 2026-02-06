@@ -31,7 +31,7 @@ class SendTransferTransaction {
     final userinfo = await getUserData();
     var accountBalance = userinfo['accountBalance'];
     DateTime dateNow = DateTime.now();
-    final date = Jiffy(dateNow).format('dd-MM-yyyy');
+    final date = Jiffy.parse(dateNow.toString()).format(pattern: 'dd-MM-yyyy');
     final bankLogo = getBankImage(bankName);
     final docRef = _firestore
         .collection('users')

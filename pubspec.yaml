@@ -58,7 +58,7 @@ dependencies:
   cached_network_image: ^3.2.3
   firebase_storage: 
   dio: ^4.0.6
-  jiffy: ^5.0.0
+  jiffy: ^6.4.4
   grouped_list: ^5.1.2
   local_auth: ^2.1.7
   
